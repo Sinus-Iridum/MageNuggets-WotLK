@@ -1,0 +1,8 @@
+MageNuggets v1.04.000
+
+- Added a Mage Travel options page plus /magenuggets travel, /magenuggets portals, and
+  /magenuggets travelconfig aliases.
+- Added optional successful Dispel feedback for Priest and successful Purge feedback
+  for Shaman, following the useful 2.39 donor behavior while retaining WotLK
+  combat-log APIs.
+- Added Mage Cooldown quick presets: All, Arcane, Fire, Frost, None.

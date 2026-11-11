@@ -1,0 +1,5 @@
+MageNuggets v1.01.000
+
+- Added Enable thank-you messages.
+- It appears on both:.
+- It controls all automatic thank-you whispers:.

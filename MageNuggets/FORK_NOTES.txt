@@ -1,0 +1,150 @@
+Mage Nuggets WotLK 3.3.5a fork
+Fork version: 1.01.001
+Forked from: Mage Nuggets 1.86
+Maintainer: Sinus_Iridum
+
+
+Changes in 1.01.001
+-------------------
+- Replaced the v1.01.000 master thank-you-message switch with three independent profile-aware switches.
+- Focus Magic, Innervate, and Power Infusion thank-you whispers can now each be enabled or disabled separately.
+- Each checkbox is positioned beside its corresponding thank-you-message section.
+- Disabling a category preserves its custom message text.
+- Existing v1.01.000 profiles migrate the former master switch state into all three individual switches, preventing disabled whispers from being unexpectedly re-enabled.
+
+Changes in 1.01.000
+-------------------
+- Added a profile-aware master "Enable thank-you messages" checkbox.
+- The checkbox is shown on both Messages and Messages 2 for convenience.
+- Unchecking it suppresses automatic thank-you whispers for Focus Magic, Innervate, and Power Infusion.
+- Custom thank-you text is preserved while the feature is disabled.
+- Existing users/profiles default to enabled, preserving original Mage Nuggets behavior.
+
+Changes in 1.00.000
+-------------------
+- Added persistent storage for movable-frame positions inside Mage Nuggets data.
+- Frame positions no longer depend on Blizzard's layout cache.
+- Existing positions are migrated into the Default profile on first fork startup where possible.
+- Added an AceDB-backed profile system with the main profile named "Default".
+- New profiles are created as copies of the active profile, including frame positions.
+- Added a Profiles panel under Interface Options > Mage Nuggets > Profiles.
+- Added profile slash commands:
+    /magenuggets profiles
+    /magenuggets profile list
+    /magenuggets profile set <name>
+    /magenuggets profile new <name>
+    /magenuggets profile delete <name>
+    /magenuggets profile default
+    /magenuggets profile resetpositions
+- Preserved original compatibility-facing TOC metadata:
+    Interface: 30300
+    Author: B-Buck (Bbuck - Eredar)
+    Version: 1.86
+- Fork versioning is stored separately in X-Fork-Version.
+
+
+v1.01.002 - Fixed thank-you toggle layout and split controls into one checkbox per individual thank-you message line.
+
+v1.01.003 - Added one Enable checkbox for every individual Messages/Messages 2 dialogue line, including Slow Fall and Focus Magic notify lines.
+
+v1.02.000 - WotLK selective backport batch
+- Preserves original compatibility metadata: Version 1.86 / Interface 30300 / original author.
+- Adds WotLK-native six-slot cooldown monitor using learned spells + GetSpellCooldown(), with per-spell filters, combat-only mode, scale, preview and profile-aware position.
+- Adds WotLK Mana Sapphire (item 33312) monitor with count, READY/EMPTY/cooldown display and combat-only option.
+- Adds focus utility monitor and class-sensitive target/focus behavior: Mage Spellsteal, Shaman Purgeable magic buffs, Priest offensive Dispel magic buffs, with remaining-duration text.
+- Extends the existing CC monitor to WotLK Shackle Undead, Hibernate and Hex.
+- Adds per-proc dedicated sound options for Hot Streak, Impact, Fingers of Frost, Brain Freeze and Missile Barrage, plus optional Polymorph-break sound. Existing generic Proc Sound remains the fallback.
+- Adds Priest cast-notify whispers for Power Infusion, Pain Suppression and Guardian Spirit, with independent enable switches and editable messages.
+- Adds Stat Monitor combat-only visibility option without replacing the original WotLK stat calculations.
+- Adds Mage Armor warning enable/disable without replacing the original WotLK armor detection.
+- Adds explicit Preview Frames / Hide Preview controls for the backported frames.
+- Integrates all new settings and movable backport frames into the existing Default/profile system.
+- Donor behavior reviewed from Mage Nuggets 2.0, 2.39, 3.42 and 10.0.1; Cataclysm/MoP/Retail-only spells, stats and APIs intentionally excluded.
+
+
+v1.02.001 - UI/class-tab and preview hotfix
+- Replaced the generic Backports tab with Mage, Priest, Shaman and Druid pages.
+- Renamed Cooldowns to Mage Cooldowns and kept it adjacent to Mage.
+- Deferred Options and Profiles registration so Options is always second-to-last and Profiles is always last.
+- Split the old combined Extended CC switch into Priest Shackle, Shaman Hex and Druid Hibernate settings, preserving the old value on migration.
+- Split the old shared focus utility toggle into Mage Spellsteal, Priest Dispel and Shaman Purge settings.
+- Fixed the cooldown preview so it previews only cooldowns and no longer piggybacks on the global 1.86 preview path.
+- Added Keep Preview controls adjacent to preview buttons; checked previews remain visible until hidden/unheld.
+- Added a Keep control next to the original Mage Nuggets Preview Frames button.
+
+
+v1.02.002
+- Mage Nuggets root page is now About.
+- Options is the first child page; Profiles remains last.
+- Original 1.86 Mage controls moved to Mage; newer additions renamed Mage 2.
+- Removed Messages 2 and merged Power Infusion into Messages.
+- Replaced Keep Preview checkboxes with Preview 20s / Persistent Preview / Disable Preview buttons.
+- Added configurable cooldown-frame bottom-right resize handle and profile-aware dimensions.
+- Improved Mana Sapphire count/cooldown text readability.
+- Fresh installs keep every Disable-style checkbox off; existing profile data is not rewritten by class-based login logic.
+- Added Options convenience buttons for resetting positions, disabling previews, enabling/disabling all message lines, and opening Profiles.
+- Removed future-donor placeholder copy from Druid.
+
+
+v1.02.003
+- Mana Sapphire count/cooldown text layout improved to keep charge text clear of cooldown bar.
+- Removed the Options-page "Convenience" heading while retaining its utility buttons.
+- Fixed target/focus Spellsteal/Purge/Dispel preview flicker by making preview state authoritative over the live aura scanner.
+- Normalized utility monitor headings (Spellsteal, Focus Spellsteal, Purgeable, Dispel).
+- Added /magenuggets config.
+- Renamed legacy Mage tab to Mage 1; newer additions remain Mage 2.
+- Hardened click-through for Mirror Image and Water Elemental by disabling both mouse input and drag registration.
+- Added 20-second Fire, Frost, and Arcane preview buttons using WotLK talent/spec-related frames and filtered cooldown previews.
+
+
+v1.02.004 - Interface Options layout containment hotfix.
+- Added real scrollable/clipped content to long legacy pages (Options, Stat Monitor, Messages, Mage 1).
+- Converted newer class/cooldown pages and Profiles to bounded scroll content.
+- Compacted two-column layouts and long text widths to prevent horizontal leakage.
+- Reworked Mage 1 preview button placement so preview controls remain inside the page.
+- Kept short Sounds page fixed because it does not require scrolling.
+
+
+v1.02.005 - UI polish hotfix
+- Reworked Mage 2 into clean Utility / Dedicated Proc Sounds columns.
+- Moved section headings off checkbox rows and increased column separation.
+- Shortened two long combat-only labels without changing behavior.
+- Increased Options utility button widths and spacing so labels stay inside button borders at common UI scales.
+
+
+v1.03.000 - WotLK Utility Backport II
+- Added a WotLK-native Balance Druid helper with live Moonfire/Insect Swarm target timers and runtime Starfall, Force of Nature, and Innervate cooldowns.
+- Added Druid helper combat-only, Moonkin-only, row toggles, scaling, preview, persistent preview, and profile-aware frame position.
+- Added Rescue Off-Screen Frames to Options/Profiles and /magenuggets rescueframes.
+- Added optional per-profile frame clamping and 10px snap-to-grid. Both default off to preserve existing layouts.
+- Removed the Open Profiles button from Options.
+- Made the About page read the fork version from TOC metadata instead of a hard-coded release string.
+
+
+v1.03.001
+- Added Priest and Shaman temporary/persistent preview controls.
+- Preview mode now temporarily overrides Click Through and Lock Frames for monitor frames so visible preview frames remain draggable.
+- Centralized monitor-frame interaction handling, including Mirror Image and Water Elemental.
+- Reflowed Options utility buttons inward to avoid Blizzard Interface Options corner clipping.
+- Druid preview now also previews Hibernate CC and clears it when preview ends.
+
+
+v1.04.000 - WotLK Travel / Utility Backport III
+- Modernized the original WotLK Mage portal/teleport window without adding post-WotLK destinations.
+- Travel window can hide unlearned destinations, show Hearthstone cooldown/bind location, show Rune of Portals / Rune of Teleportation counts, and has profile-aware scale.
+- Added a Mage Travel options page plus /magenuggets travel, /magenuggets portals, and /magenuggets travelconfig aliases. Existing /magenuggets ports remains supported.
+- Added optional successful Dispel feedback for Priest and successful Purge feedback for Shaman, following the useful 2.39 donor behavior while retaining WotLK combat-log APIs.
+- Added Mage Cooldown quick presets: All, Arcane, Fire, Frost, None. Spec presets keep shared Mage cooldowns plus the selected WotLK talent-tree cooldowns.
+- Added Mage Cooldown sort modes: Soonest, Longest, and A-Z.
+- Preserved original compatibility metadata (Version 1.86 / Interface 30300 / original author) and the existing profile/frame system.
+
+
+v1.05.000 - UI / Profiles / Frame Layout modernization
+- Added Layout Mode: a persistent all-monitor preview designed specifically for arranging frames.
+- Layout Mode temporarily overrides Lock Frames and Click Through, then restores normal interaction when disabled.
+- Added /magenuggets layout and /magenuggets layoutoff.
+- Added profile rename support in the Profiles UI and /magenuggets profile rename <name>. The protected Default profile remains non-renamable/non-deletable.
+- Expanded/scroll-safe Profiles layout to fit copy, rename, reset, and rescue tools cleanly.
+- Mage Travel now keeps two selectable presentations: Layout A (modern v1.04 style) and Layout B (compact original-style 1.86 geometry).
+- Travel layout selection is profile-aware; both layouts retain the same WotLK-only secure portal/teleport buttons.
+- Mage Travel options are now scroll-safe and show the currently selected Layout A / Layout B mode.

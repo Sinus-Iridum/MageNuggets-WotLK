@@ -1,0 +1,6 @@
+MageNuggets v1.02.003
+
+- Removed the Options-page "Convenience" heading while retaining its utility buttons.
+- Fixed target/focus Spellsteal/Purge/Dispel preview flicker by making preview state
+  authoritative over the live aura scanner.
+- Added /magenuggets config.

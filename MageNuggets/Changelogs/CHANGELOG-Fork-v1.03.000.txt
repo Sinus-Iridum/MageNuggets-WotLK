@@ -1,0 +1,7 @@
+MageNuggets v1.03.000
+
+- Added a WotLK-native Balance Druid helper with live Moonfire/Insect Swarm target
+  timers and runtime Starfall, Force of Nature, and Innervate cooldowns.
+- Added Druid helper combat-only, Moonkin-only, row toggles, scaling, preview,
+  persistent preview, and profile-aware frame position.
+- Added Rescue Off-Screen Frames to Options/Profiles and /magenuggets rescueframes.

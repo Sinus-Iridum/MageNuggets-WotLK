@@ -1,0 +1,97 @@
+MageNuggets for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/MageNuggets-WotLK
+
+v1.05.001
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.05.000
+- Added Layout Mode for arranging monitors and added profile renaming.
+
+v1.04.000
+- Added a Mage Travel options page plus /magenuggets travel, /magenuggets portals, and
+  /magenuggets travelconfig aliases.
+- Added optional successful Dispel feedback for Priest and successful Purge feedback
+  for Shaman, following the useful 2.39 donor behavior while retaining WotLK
+  combat-log APIs.
+- Added Mage Cooldown quick presets: All, Arcane, Fire, Frost, None.
+
+v1.03.001
+- Added Priest and Shaman temporary/persistent preview controls.
+- Preview mode now temporarily overrides Click Through and Lock Frames for monitor
+  frames so visible preview frames remain draggable.
+- Centralized monitor-frame interaction handling, including Mirror Image and Water
+  Elemental.
+
+v1.03.000
+- Added a WotLK-native Balance Druid helper with live Moonfire/Insect Swarm target
+  timers and runtime Starfall, Force of Nature, and Innervate cooldowns.
+- Added Druid helper combat-only, Moonkin-only, row toggles, scaling, preview,
+  persistent preview, and profile-aware frame position.
+- Added Rescue Off-Screen Frames to Options/Profiles and /magenuggets rescueframes.
+
+v1.02.005
+- Moved section headings off checkbox rows and increased column separation.
+- Reworked Mage 2 into clean Utility / Dedicated Proc Sounds columns.
+- Shortened two long combat-only labels without changing behavior.
+
+v1.02.004
+- Added real scrollable/clipped content to long legacy pages (Options, Stat Monitor,
+  Messages, Mage 1).
+- Converted newer class/cooldown pages and Profiles to bounded scroll content.
+- Compacted two-column layouts and long text widths to prevent horizontal leakage.
+
+v1.02.003
+- Removed the Options-page "Convenience" heading while retaining its utility buttons.
+- Fixed target/focus Spellsteal/Purge/Dispel preview flicker by making preview state
+  authoritative over the live aura scanner.
+- Added /magenuggets config.
+
+v1.02.002
+- Removed Messages 2 and merged Power Infusion into Messages.
+- Replaced Keep Preview checkboxes with Preview 20s / Persistent Preview / Disable
+  Preview buttons.
+- Added configurable cooldown-frame bottom-right resize handle and profile-aware
+  dimensions.
+
+v1.02.001
+- Replaced the generic Backports tab with Mage, Priest, Shaman and Druid pages.
+- Fixed the cooldown preview so it previews only cooldowns and no longer piggybacks on
+  the global 1.86 preview path.
+- Added Keep Preview controls adjacent to preview buttons; checked previews remain
+  visible until hidden/unheld.
+
+v1.02.000
+- Adds WotLK-native six-slot cooldown monitor using learned spells +
+  GetSpellCooldown(), with per-spell filters, combat-only mode, scale, preview and
+  profile-aware position.
+- Adds WotLK Mana Sapphire (item 33312) monitor with count, READY/EMPTY/cooldown
+  display and combat-only option.
+- Adds focus utility monitor and class-sensitive target/focus behavior: Mage
+  Spellsteal, Shaman Purgeable magic buffs, Priest offensive Dispel magic buffs, with
+  remaining-duration text.
+
+v1.01.003
+- Release details unavailable.
+
+v1.01.002
+- Release details unavailable.
+
+v1.01.001
+- Focus Magic thank-you messages.
+- Innervate thank-you messages.
+- Power Infusion thank-you messages.
+
+v1.01.000
+- Added Enable thank-you messages.
+- It appears on both:.
+- It controls all automatic thank-you whispers:.
+
+v1.00.000
+- Persistent positions profiles.
+
+v1.86
+- Release details unavailable.
+

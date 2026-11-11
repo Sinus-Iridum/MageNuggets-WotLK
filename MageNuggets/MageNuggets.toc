@@ -1,0 +1,26 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/MageNuggets-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 30300
+## Title: Mage Nuggets
+## Author: B-Buck (Bbuck - Eredar)
+## Version: 1.86
+## Notes: Mage Nuggets is a mage utility with many useful nuggets to make the lives of mages easier.
+## DefaultState: Enabled
+## LoadOnDemand: 0
+## SavedVariables: MageNuggetsDB
+## SavedVariablesPerCharacter: MageNugz
+## X-Fork-Version: 1.05.001
+## X-MageNuggetsBuild: WotLK 3.3.5a v1.05.001
+## X-Fork-Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+## X-Original-Version: 1.86
+## X-Original-Author: B-Buck (Bbuck - Eredar)
+## X-Original-Interface: 30300
+## X-Backport-Donors: Mage Nuggets 2.0, 2.39, 3.42, 10.0.1
+embeds.xml
+Localization\MNLocale-enUS.lua
+magenuggets.xml
+MNProfiles.lua
+MNBackports.lua
+MNTravel.lua
+MNTabOrder.lua

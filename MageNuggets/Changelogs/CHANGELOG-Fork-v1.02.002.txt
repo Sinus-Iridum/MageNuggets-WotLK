@@ -1,0 +1,7 @@
+MageNuggets v1.02.002
+
+- Removed Messages 2 and merged Power Infusion into Messages.
+- Replaced Keep Preview checkboxes with Preview 20s / Persistent Preview / Disable
+  Preview buttons.
+- Added configurable cooldown-frame bottom-right resize handle and profile-aware
+  dimensions.

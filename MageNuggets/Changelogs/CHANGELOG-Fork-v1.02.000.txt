@@ -1,0 +1,10 @@
+MageNuggets v1.02.000
+
+- Adds WotLK-native six-slot cooldown monitor using learned spells +
+  GetSpellCooldown(), with per-spell filters, combat-only mode, scale, preview and
+  profile-aware position.
+- Adds WotLK Mana Sapphire (item 33312) monitor with count, READY/EMPTY/cooldown
+  display and combat-only option.
+- Adds focus utility monitor and class-sensitive target/focus behavior: Mage
+  Spellsteal, Shaman Purgeable magic buffs, Priest offensive Dispel magic buffs, with
+  remaining-duration text.

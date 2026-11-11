@@ -1,0 +1,5 @@
+MageNuggets v1.01.001
+
+- Focus Magic thank-you messages.
+- Innervate thank-you messages.
+- Power Infusion thank-you messages.

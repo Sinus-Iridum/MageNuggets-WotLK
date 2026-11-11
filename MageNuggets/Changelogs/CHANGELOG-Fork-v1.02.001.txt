@@ -1,0 +1,7 @@
+MageNuggets v1.02.001
+
+- Replaced the generic Backports tab with Mage, Priest, Shaman and Druid pages.
+- Fixed the cooldown preview so it previews only cooldowns and no longer piggybacks on
+  the global 1.86 preview path.
+- Added Keep Preview controls adjacent to preview buttons; checked previews remain
+  visible until hidden/unheld.

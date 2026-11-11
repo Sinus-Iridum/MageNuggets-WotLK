@@ -1,0 +1,7 @@
+MageNuggets v1.03.001
+
+- Added Priest and Shaman temporary/persistent preview controls.
+- Preview mode now temporarily overrides Click Through and Lock Frames for monitor
+  frames so visible preview frames remain draggable.
+- Centralized monitor-frame interaction handling, including Mirror Image and Water
+  Elemental.

@@ -1,0 +1,3 @@
+MageNuggets v1.05.000
+
+- Added Layout Mode for arranging monitors and added profile renaming.

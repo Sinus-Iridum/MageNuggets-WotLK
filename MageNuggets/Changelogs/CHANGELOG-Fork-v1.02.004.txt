@@ -1,0 +1,6 @@
+MageNuggets v1.02.004
+
+- Added real scrollable/clipped content to long legacy pages (Options, Stat Monitor,
+  Messages, Mage 1).
+- Converted newer class/cooldown pages and Profiles to bounded scroll content.
+- Compacted two-column layouts and long text widths to prevent horizontal leakage.

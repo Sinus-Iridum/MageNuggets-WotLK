@@ -1,0 +1,5 @@
+MageNuggets v1.02.005
+
+- Moved section headings off checkbox rows and increased column separation.
+- Reworked Mage 2 into clean Utility / Dedicated Proc Sounds columns.
+- Shortened two long combat-only labels without changing behavior.
